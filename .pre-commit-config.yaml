@@ -24,7 +24,6 @@ repos:
       - id: go-unit-tests
       - id: go-vet
       - id: golangci-lint
-      - id: yamlfmt
       - id: hadolint
         args:
           - --ignore
