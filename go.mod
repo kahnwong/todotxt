@@ -6,7 +6,7 @@ require (
 	github.com/1set/todotxt v0.0.4
 	github.com/go-playground/validator/v10 v10.30.6
 	github.com/gofiber/fiber/v3 v3.8.0
-	github.com/rs/zerolog v1.35.1
+	github.com/rs/zerolog v1.36.0
 	github.com/samber/slog-fiber v1.22.2
 	github.com/samber/slog-zerolog/v2 v2.9.2
 	github.com/sethvargo/go-envconfig/v2 v2.0.0
